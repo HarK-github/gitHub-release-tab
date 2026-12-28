@@ -1,6 +1,6 @@
 // Wait for the GitHub navigation bar to load
 const addReleaseTab = () => {
-    const navBar = document.querySelector("ul.UnderlineNav-body");
+    const navBar = document.querySelector("[aria-label=\"Repository\"] > ul");
 
     if (navBar && !document.querySelector(".release-tab")) {
         // Create the "Release" tab as an <li> element
